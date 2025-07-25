@@ -34,4 +34,22 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get searchForEvent => 'ابحث عن حدث';
+
+  @override
+  String get language => 'اللغة';
+
+  @override
+  String get theme => 'وضع الاضائة';
+
+  @override
+  String get languageName => 'اللغة العربية';
+
+  @override
+  String get dark => 'داكن';
+
+  @override
+  String get light => 'نهاري';
+
+  @override
+  String get logout => 'تسجيل الخروج';
 }

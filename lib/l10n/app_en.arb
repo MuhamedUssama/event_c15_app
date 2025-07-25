@@ -7,6 +7,12 @@
   "profile": "Profile",
   "welcomeBack": "Welcome Back ✨",
   "en": "EN",
-  "searchForEvent": "Search for Event"
+  "searchForEvent": "Search for Event",
+  "language": "Language",
+  "theme": "Theme",
+  "languageName": "English",
+  "dark": "Dark",
+  "light": "Light",
+  "logout": "Logout"
 
 }

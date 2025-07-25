@@ -64,6 +64,11 @@ class AppTheme {
         fontWeight: FontWeight.bold,
         color: AppColors.primaryColor,
       ),
+      displayMedium: TextStyle(
+        fontSize: 20,
+        fontWeight: FontWeight.bold,
+        color: Colors.black,
+      ),
     ),
   );
 
@@ -114,24 +119,28 @@ class AppTheme {
       ),
     ),
     textTheme: TextTheme(
-      bodySmall: TextStyle(color: Colors.white, fontSize: 14),
-      bodyMedium: TextStyle(color: Colors.white, fontSize: 16),
-      bodyLarge: TextStyle(color: Colors.white, fontSize: 18),
-      titleSmall: TextStyle(
-        color: AppColors.lightBackgroundColor,
-        fontSize: 14,
-        fontWeight: FontWeight.w400,
-      ),
-      titleMedium: TextStyle(
-        color: AppColors.lightBackgroundColor,
-        fontSize: 24,
-        fontWeight: FontWeight.bold,
-      ),
-      displaySmall: TextStyle(
-        fontSize: 14,
-        fontWeight: FontWeight.bold,
-        color: AppColors.darkBackgroundColor,
-      ),
-    ),
+        bodySmall: TextStyle(color: Colors.white, fontSize: 14),
+        bodyMedium: TextStyle(color: Colors.white, fontSize: 16),
+        bodyLarge: TextStyle(color: Colors.white, fontSize: 18),
+        titleSmall: TextStyle(
+          color: AppColors.lightBackgroundColor,
+          fontSize: 14,
+          fontWeight: FontWeight.w400,
+        ),
+        titleMedium: TextStyle(
+          color: AppColors.lightBackgroundColor,
+          fontSize: 24,
+          fontWeight: FontWeight.bold,
+        ),
+        displaySmall: TextStyle(
+          fontSize: 14,
+          fontWeight: FontWeight.bold,
+          color: AppColors.darkBackgroundColor,
+        ),
+        displayMedium: TextStyle(
+          fontSize: 20,
+          fontWeight: FontWeight.bold,
+          color: AppColors.lightBackgroundColor,
+        )),
   );
 }
