@@ -31,4 +31,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get en => 'EN';
+
+  @override
+  String get searchForEvent => 'Search for Event';
 }

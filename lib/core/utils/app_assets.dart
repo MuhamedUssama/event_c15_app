@@ -12,6 +12,7 @@ abstract class AppIcons {
   static const String sun = '${_basePath}sun.svg';
   static const String heart = '${_basePath}heart.svg';
   static const String activeHeart = '${_basePath}active_heart.svg';
+  static const String search = '${_basePath}search.svg';
 }
 
 abstract class AppImages {

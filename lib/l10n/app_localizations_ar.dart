@@ -31,4 +31,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get en => 'ع';
+
+  @override
+  String get searchForEvent => 'ابحث عن حدث';
 }
