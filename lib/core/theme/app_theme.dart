@@ -3,35 +3,54 @@ import 'package:flutter/material.dart';
 
 class AppTheme {
   static ThemeData light = ThemeData(
-      scaffoldBackgroundColor: AppColors.lightBackgroundColor,
-      primaryColor: AppColors.primaryColor,
-      inputDecorationTheme: InputDecorationTheme(
-        border: OutlineInputBorder(
+    scaffoldBackgroundColor: AppColors.lightBackgroundColor,
+    primaryColor: AppColors.primaryColor,
+    inputDecorationTheme: InputDecorationTheme(
+      border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(18),
           borderSide: BorderSide(
             color: Colors.grey,
-          )
-        ),
-        focusedBorder: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(18),
-            borderSide: BorderSide(
-              color: Colors.grey,
-            )
-        ),
-        enabledBorder: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(18),
-            borderSide: BorderSide(
-              color: Colors.grey,
-            )
-        ),
+          )),
+      focusedBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(18),
+          borderSide: BorderSide(
+            color: Colors.grey,
+          )),
+      enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(18),
+          borderSide: BorderSide(
+            color: Colors.grey,
+          )),
+    ),
+    bottomNavigationBarTheme: BottomNavigationBarThemeData(
+      backgroundColor: AppColors.primaryColor,
+      elevation: 0,
+      enableFeedback: false,
+      type: BottomNavigationBarType.fixed,
+      selectedLabelStyle: TextStyle(
+        fontSize: 12,
+        fontWeight: FontWeight.w700,
+        color: AppColors.lightBackgroundColor,
       ),
-      textTheme: TextTheme(
-        bodySmall: TextStyle(color: Colors.black, fontSize: 14),
-        bodyMedium: TextStyle(color: Colors.black, fontSize: 16),
-        bodyLarge: TextStyle(color: Colors.black, fontSize: 18),
-      ));
-
-
+      unselectedLabelStyle: TextStyle(
+        fontSize: 12,
+        fontWeight: FontWeight.w700,
+        color: AppColors.lightBackgroundColor,
+      ),
+    ),
+    floatingActionButtonTheme: FloatingActionButtonThemeData(
+      backgroundColor: AppColors.primaryColor,
+      foregroundColor: AppColors.lightBackgroundColor,
+      shape: CircleBorder(
+        side: BorderSide(color: AppColors.lightBackgroundColor, width: 5),
+      ),
+    ),
+    textTheme: TextTheme(
+      bodySmall: TextStyle(color: Colors.black, fontSize: 14),
+      bodyMedium: TextStyle(color: Colors.black, fontSize: 16),
+      bodyLarge: TextStyle(color: Colors.black, fontSize: 18),
+    ),
+  );
 
   static ThemeData dark = ThemeData(
       scaffoldBackgroundColor: AppColors.darkBackgroundColor,
@@ -39,30 +58,46 @@ class AppTheme {
       inputDecorationTheme: InputDecorationTheme(
         suffixIconColor: Colors.white,
         prefixIconColor: Colors.white,
-        labelStyle: TextStyle(
-          color: Colors.white
-        ),
+        labelStyle: TextStyle(color: Colors.white),
         border: OutlineInputBorder(
             borderRadius: BorderRadius.circular(18),
             borderSide: BorderSide(
               color: AppColors.primaryColor,
-            )
-        ),
+            )),
         focusedBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(18),
             borderSide: BorderSide(
               color: AppColors.primaryColor,
-            )
-        ),
+            )),
         enabledBorder: OutlineInputBorder(
             borderRadius: BorderRadius.circular(18),
             borderSide: BorderSide(
               color: AppColors.primaryColor,
-            )
-        ),
-
+            )),
       ),
-
+      bottomNavigationBarTheme: BottomNavigationBarThemeData(
+        backgroundColor: AppColors.darkBackgroundColor,
+        elevation: 0,
+        enableFeedback: false,
+        type: BottomNavigationBarType.fixed,
+        selectedLabelStyle: TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w700,
+          color: AppColors.lightBackgroundColor,
+        ),
+        unselectedLabelStyle: TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w700,
+          color: AppColors.lightBackgroundColor,
+        ),
+      ),
+      floatingActionButtonTheme: FloatingActionButtonThemeData(
+        backgroundColor: AppColors.darkBackgroundColor,
+        foregroundColor: AppColors.lightBackgroundColor,
+        shape: CircleBorder(
+          side: BorderSide(color: AppColors.lightBackgroundColor, width: 5),
+        ),
+      ),
       textTheme: TextTheme(
         bodySmall: TextStyle(color: Colors.white, fontSize: 14),
         bodyMedium: TextStyle(color: Colors.white, fontSize: 16),

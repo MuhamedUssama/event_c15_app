@@ -1,4 +1,8 @@
 {
-"title_start":"Personalize Your Experience",
-"description_start":"Choose your preferred theme and language to get started with a comfortable, tailored experience that suits your style."
+  "title_start":"Personalize Your Experience",
+  "description_start":"Choose your preferred theme and language to get started with a comfortable, tailored experience that suits your style.",
+  "home" : "Home",
+  "maps": "Maps",
+  "love": "Love",
+  "profile": "Profile"
 }

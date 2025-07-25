@@ -1,11 +1,12 @@
 import 'package:event_c15_app/core/app_routes/routes.dart';
 import 'package:event_c15_app/core/provider/app_provider.dart';
 import 'package:event_c15_app/core/theme/app_theme.dart';
+import 'package:event_c15_app/l10n/app_localizations.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 // import 'package:flutter_riverpod/flutter_riverpod.dart' hide ChangeNotifierProvider;
 import 'package:flutter_localizations/flutter_localizations.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
 import 'package:provider/provider.dart';
 
 import 'firebase_options.dart';
@@ -52,11 +53,20 @@ class MyApp extends StatelessWidget {
             Locale('ar'),
           ],
           routes: AppRoutes.routes,
+          initialRoute: _getInitialRoute(),
           theme: AppTheme.light,
           darkTheme: AppTheme.dark,
           themeMode: provider.theme,
         );
       },
     );
+  }
+
+  String _getInitialRoute() {
+    if (FirebaseAuth.instance.currentUser != null) {
+      return AppRoutes.navigationLayout;
+    } else {
+      return AppRoutes.start;
+    }
   }
 }
