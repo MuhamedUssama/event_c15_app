@@ -13,5 +13,15 @@
   "languageName": "اللغة العربية",
   "dark": "داكن",
   "light": "نهاري",
-  "logout": "تسجيل الخروج"
+  "logout": "تسجيل الخروج",
+  "createEvent": "انشاء حدث",
+  "title": "العنوان",
+  "description": "التفاصيل",
+  "eventDate": "تاريخ الحدث",
+  "eventTime": "وقت الحدث",
+  "chooseDate": "اختر تاريخ",
+  "chooseTime": "اختر وقت",
+  "location": "المكان",
+  "chooseEventLoation": "اختر مكان الحدث",
+  "addEvent": "اضف حدث"
 }

@@ -1,3 +1,4 @@
+import 'package:event_c15_app/core/app_routes/routes.dart';
 import 'package:event_c15_app/modules/navigation_layout/manager/navigation_layout_provider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -16,7 +17,9 @@ class NavigationLayoutScreen extends StatelessWidget {
           return Scaffold(
             body: provider.tabs[provider.currentIndex],
             floatingActionButton: FloatingActionButton(
-              onPressed: () {},
+              onPressed: () {
+                Navigator.pushNamed(context, AppRoutes.createEvent);
+              },
               child: Icon(Icons.add),
             ),
             floatingActionButtonLocation:

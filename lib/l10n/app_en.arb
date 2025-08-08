@@ -13,6 +13,15 @@
   "languageName": "English",
   "dark": "Dark",
   "light": "Light",
-  "logout": "Logout"
-
+  "logout": "Logout",
+  "createEvent": "Create Event",
+  "title": "Title",
+  "description": "Description",
+  "eventDate": "Event Date",
+  "eventTime": "Event Time",
+  "chooseDate": "Choose Date",
+  "chooseTime": "Choose Time",
+  "location": "Location",
+  "chooseEventLoation": "Choose Event Location",
+  "addEvent": "Add Event"
 }

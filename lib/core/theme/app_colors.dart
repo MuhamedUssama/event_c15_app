@@ -6,4 +6,5 @@ class AppColors {
   static const Color darkBackgroundColor = Color(0xff101127);
   static const Color grey = Color(0XFFF2FEFF);
   static const Color red = Color(0XFFFF5659);
+  static const Color darkGrey = Color(0XFF7B7B7B);
 }

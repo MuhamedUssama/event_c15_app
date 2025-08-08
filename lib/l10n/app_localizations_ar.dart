@@ -52,4 +52,34 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get logout => 'تسجيل الخروج';
+
+  @override
+  String get createEvent => 'انشاء حدث';
+
+  @override
+  String get title => 'العنوان';
+
+  @override
+  String get description => 'التفاصيل';
+
+  @override
+  String get eventDate => 'تاريخ الحدث';
+
+  @override
+  String get eventTime => 'وقت الحدث';
+
+  @override
+  String get chooseDate => 'اختر تاريخ';
+
+  @override
+  String get chooseTime => 'اختر وقت';
+
+  @override
+  String get location => 'المكان';
+
+  @override
+  String get chooseEventLoation => 'اختر مكان الحدث';
+
+  @override
+  String get addEvent => 'اضف حدث';
 }

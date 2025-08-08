@@ -1,5 +1,6 @@
 import 'package:event_c15_app/modules/auth/screens/create_account_screen.dart';
 import 'package:event_c15_app/modules/auth/screens/login_screen.dart';
+import 'package:event_c15_app/modules/create_event/ui/create_event_screen.dart';
 import 'package:event_c15_app/modules/navigation_layout/navigation_layout_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -13,6 +14,7 @@ class AppRoutes {
     login: (_) => LoginScreen(),
     createAccount: (_) => CreateAccountScreen(),
     navigationLayout: (_) => const NavigationLayoutScreen(),
+    createEvent: (_) => CreateEventScreen(),
   };
 
   static const String splash = "/";
@@ -20,4 +22,5 @@ class AppRoutes {
   static const String login = "/login";
   static const String createAccount = "/createAccount";
   static const String navigationLayout = '/navigationLayout';
+  static const String createEvent = '/createEventScreen';
 }
